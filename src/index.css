@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.app-shell {
+  background: #193840;
+}
+
+.app-menu {
+  background: #08191c;
+  border-bottom: 1px solid #42b4ca;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 22%);
+}
+
+.app-menu .nav-link {
+  color: #bfde42;
+}
+
+.app-menu .nav-link:hover,
+.app-menu .nav-link.active {
+  color: #42b4ca;
+}
+
+.character-card {
+  background: #102f35;
+  border: 1px solid #42b4ca;
+  box-shadow: 0 12px 30px rgb(0 0 0 / 25%);
+}
+
+.character-card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.menu-logo {
+  display: block;
+  width: 150px;
+  height: auto;
+}
